@@ -1,0 +1,34 @@
+.nav {
+  background-color: #f9f9fd;
+  padding: 25px 50px;
+  border-top: 2px solid rgba(0, 0, 0, 0.2);
+  position: fixed;
+  width: 100%;
+  box-sizing: border-box;
+  bottom: 0;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-link {
+  position: relative;
+}
+
+.chat-notification {
+  bottom: 12px;
+  left: 12px;
+}
+
+.ellipsis-notification {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  background-color: tomato;
+  border-radius: 50%;
+  left: 25px;
+  bottom: 20px;
+}

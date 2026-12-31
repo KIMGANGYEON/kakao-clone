@@ -1,0 +1,37 @@
+.user-component {
+  padding: 0px var(--base-padding);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.user-component__img {
+  display: flex;
+  align-items: center;
+}
+
+.user-component__img img {
+  width: 70px;
+  height: 70px;
+  border-radius: 30%;
+  margin-right: 20px;
+}
+
+.user-component__img span {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.user-component__img-s img {
+  width: 55px;
+  height: 55px;
+}
+
+.user-component__img-s span {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.user-component__text {
+  color: rgba(0, 0, 0, 0.4);
+}
