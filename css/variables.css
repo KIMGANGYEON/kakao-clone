@@ -14,3 +14,7 @@
   border-radius: 50%;
   position: absolute;
 }
+
+.main-box {
+  padding: 0px var(--base-padding);
+}
